@@ -1,0 +1,10 @@
+# Build settings for Netlify. These override the settings in the Netlify UI,
+# which still specify Node 10 (no longer available on current build images).
+[build]
+  command = "yarn build"
+  publish = "_book"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # VuePress 1.x uses webpack 4, which needs the legacy OpenSSL provider on Node 17+.
+  NODE_OPTIONS = "--openssl-legacy-provider"

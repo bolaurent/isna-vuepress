@@ -1,6 +1,9 @@
 module.exports = {
   title: 'Intersex Society of North America',
   description: '',
+  // Do not prefetch the JS chunk for every page on first load. With hundreds of
+  // pages this caused ~330 JS requests per visit, which Netlify now bills for.
+  shouldPrefetch: () => false,
   head: [
     ['link', {rel: 'icon', href: '/favicon.ico'}],
   ],
@@ -21,35 +24,8 @@ module.exports = {
     'canonical': {
       baseURL: 'https://isna.org',
     },
-    'robots': {
-      host: 'https://isna.org',
-      policies: [
-        {
-          userAgent: '*',
-          disallow: [
-            '/',
-          ],
-        },
-        {
-          userAgent: 'Googlebot',
-          allow: [
-            '/',
-          ],
-        },
-        {
-          userAgent: 'Slurp',
-          allow: [
-            '/',
-          ],
-        },
-        {
-          userAgent: 'Bingbot',
-          allow: [
-            '/',
-          ],
-        }
-      ]
-    },
+    // robots.txt is now a static file: src/.vuepress/public/robots.txt
+    // (vuepress-plugin-robots mangled the sitemap URL to "https:/isna.org/...")
     'sitemap': {
       hostname: 'https://isna.org',
       exclude: ['/404.html'],
