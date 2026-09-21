@@ -1,284 +1,249 @@
-/donate     /
-/hermaphroditesspeak/     /videos/hermaphrodites_speak/
-/lessonsfromtheintersexed/     /books/lessons/
-/library/books/     /books/
-/videos/sf__hrc__hearing/     /videos/sf_hrc_hearing/
-/files/SFHRC__Intersex__Report.pdf     /files/SFHRC_Intersex_Report.pdf
-/articles/tips__for__parents/     /articles/tips_for_parents/
-/events/ducket2000/     /
-/search/     /
-/event/     /
-/event/*     /
-/contact/email/     /about/contact/
-/node/631/     /articles/tips_for_parents/
-/appeal/     /
-/advisoryboard.html     /about/medicalboard/
-/analog.html     /node/159/
-/anobib.html     /bibliographies/
-/articles/kaiserethicsrounds.pdf     /pdf/kaiserethicsrounds.pdf
-/barcellos-carta.html     /node/32/
-/bibliographies/*     /bibliographies/
-/bibliographies.htm     /bibliographies/
-/bigbib.html     /bibliographies/
-/bookshelf.html     /taxonomy/page/or/37/
-/burton2002.html     /node/196/
-/buy.html     /videos/
-/chrysalis.html     /books/chrysalis/
-/colombia.*.html     /colombia/
-/compare.html     /compare/
-/dreger-ambivalent.htm     /node/106/
-/dregerart.html     /node/106
-/duckett2000.html     /node/124
-/enfrent.html     /node/114
-/enslerboston.html     /node/693
-/espanol/comparacion.html     /node/158
-/espanol/nuevemitos.html     /node/7
-/espanol/que.html     /node/151
-/events/2001-11-creatingchange.html     /node/63
-/faq_contents.html     /faq/
-/faq-medical.html     /faq/
-/faq/faq-ais.html     /faq/conditions/
-/faq/faq-ally.html     /node/191
-/faq/faq-gender.html     /node/101
-/faq/faq-isna.html     /node/727
-/faq/faq-legal.html     /node/128
-/faq/language.html     /node/16
-/faq/progestin.html     /faq/conditions/progestin/
-/faq/writing-guidelines.html     /node/169
-/faq.html     /faq/
-/faq2.html     /faq/
-/foley-morley.html     /node/83
-/frequency.html     /faq/frequency/
-/hermspeak.html     /videos/hermaphrodites_speak
-/history.html     /library/history
-/HWA     /library/hwa
-/hwa.*.html     /library/hwa
-/hypospadias-guide.html     /node/81
-/hypospadias.html     /node/81
-/index-sp     /espanol
-/index.html     /
-/isna-news.html   /
-/isnainnews.html   /
-/join.html     https://secure.groundspring.org/dn/index.php?aid=27776
-/legal/index.html     /legal
-/legal.html     /legal
-/lessonsfromtheintersexed     /books/lessons
-/library/bibbyauthor.html     /node/184
-/library/bibbyyear.html     /node/118
-/library/bibliography.html     /bibliographies
-/library/bibonline.html     /node/22
-/links.html     /weblink/
-/membership.html     https://secure.groundspring.org/dn/index.php?aid=27776
-/missingvagina.html     /node/156
-/mwpes2000.html     /node/85
-/new.html     /new
-/newbib.html     /library/bibliography.html
-/news/archive/00000001.cgi     /node/57
-/news/archive/00000002.cgi     /node/56
-/news/archive/00000003.cgi     /node/8
-/news/archive/00000004.cgi     /node/104
-/news/archive/00000005.cgi     /node/28
-/news/archive/00000006.cgi     /node/177
-/news/archive/00000007.cgi     /node/111
-/news/archive/00000008.cgi     /node/90
-/news/archive/00000009.cgi     /node/95
-/news/archive/00000010.cgi     /node/67
-/news/archive/00000011.cgi     /node/115
-/news/archive/00000012.cgi     /node/15
-/news/archive/00000013.cgi     /node/98
-/news/archive/00000014.cgi     /node/175
-/news/archive/00000015.cgi     /node/24
-/news/archive/00000016.cgi     /node/100
-/news/archive/00000017.cgi     /node/174
-/news/archive/00000018.cgi     /node/50
-/news/archive/00000019.cgi     /node/65
-/news/archive/00000020.cgi     /node/46
-/news/archive/00000021.cgi     /node/108
-/news/archive/00000022.cgi     /node/123
-/news/archive/00000023.cgi     /node/96
-/news/archive/00000024.cgi     /node/176
-/news/archive/00000025.cgi     /node/72
-/news/archive/00000026.cgi     /node/52
-/news/archive/00000027.cgi     /node/9
-/news/archive/00000028.cgi     /node/109
-/news/archive/00000029.cgi     /node/146
-/news/archive/00000030.cgi     /node/4
-/news/archive/00000031.cgi     /node/190
-/news/archive/00000032.cgi     /node/173
-/news/archive/00000033.cgi     /node/131
-/news/archive/00000034.cgi     /node/136
-/news/archive/00000035.cgi     /node/178
-/news/archive/00000036.cgi     /node/99
-/news/archive/00000037.cgi     /node/161
-/news/archive/00000038.cgi     /node/49
-/news/archive/00000039.cgi     /node/129
-/news/archive/00000040.cgi     /node/141
-/news/archive/00000041.cgi     /node/103
-/news/archive/00000042.cgi     /node/30
-/news/archive/00000043.cgi     /node/19
-/news/archive/00000044.cgi     /node/154
-/news/index.html     /
-/pdf/dreger-compare.pdf     /pdf/compare.pdf
-/personas-is.html     /node/64
-/pr02-23-00.html     /node/153
-/pr06-25-00.html     /node/89
-/pr07-09-01.html     /node/170
-/pr1-13-98.html     /node/60
-/pr1-15-98.html     /node/140
-/pr1-98.html     /node/69
-/pr10-21-98.html     /node/31
-/pr10-25-99.html     /node/181
-/pr11-15-98.html     /node/76
-/pr11-18-97.html     /node/189
-/pr11-26-97.html     /node/165
-/pr11-27-98.html     /node/144
-/pr12-11-98.html     /node/36
-/pr12-15-97.html     /node/25
-/pr12-20-97.html     /node/134
-/pr12-4-97.html     /node/185
-/pr12-97.html     /node/2
-/pr2-11-98.html     /node/41
-/pr2-23-99.html     /node/82
-/pr2-5-98.html     /node/120
-/pr2-6-98.html     /node/157
-/pr20010725.html     /node/44
-/pr20010816.html     /node/33
-/pr20011005.html     /node/119
-/pr20011009.html     /node/179
-/pr20011201.html     /node/164
-/pr20011202.html     /node/133
-/pr20011228.html     /node/122
-/pr20020103.html     /node/102
-/pr20020107.html     /node/152
-/pr20020118.html     /node/37
-/pr20020120.html     /node/150
-/pr20020204.html     /node/53
-/pr20020212.html     /node/121
-/pr20020218.html     /node/135
-/pr20030205.html     /node/145
-/pr20030515.html     /node/93
-/pr20030528.html     /node/168
-/pr20030722.html     /node/116
-/pr20030729.html     /node/73
-/pr20030930.html     /node/29
-/pr20031022.html     /node/55
-/pr3-11-98.html     /node/188
-/pr3-15-98.html     /node/183
-/pr3-16-98.html     /node/79
-/pr3-5-98.html     /node/54
-/pr3-7-98.html     /node/18
-/pr4-29-99.html     /node/107
-/pr4-6-98.html     /node/77
-/pr5-1-98.html     /node/1
-/pr5-20-98.html     /node/160
-/pr5-22-98.html     /node/71
-/pr5-24-98.html     /node/45
-/pr5-29-98.html     /node/132
-/pr5-5-98.html     /node/92
-/pr6-4-98.html     /node/182
-/pr7-12-98.html     /node/80
-/pr7-13-98.html     /node/70
-/pr7-27-98.html     /node/17
-/pr7-28-98.html     /node/48
-/pr8-20-99.html     /node/167
-/pr8-26-99.html     /node/172
-/pr8-6-98.html     /node/180
-/pr8-7-98.html     /node/137
-/pr9-1-97.html     /node/127
-/pr9-1-98.html     /node/47
-/pr9-11-97.html     /node/14
-/pr9-2-98.html     /node/84
-/pr9-28-99.html     /node/59
-/pr9-9-99.html     /node/117
-/pressrelbib.html     /
-/readonline.html     /bibliographies
-/recentpubs.html     /library/recentpublications
-/recommendations.html     /node/138
-/reinerprecepts.html     /node/694
-/resolution.html     /node/78
-/staffboard.html     /taxonomy/page/or/3
-/store-dregerethics.html     /ageofethics
-/store-herm.html     /videos/hermaphrodites_speak
-/store-kesslerlessons.html     /books/lessons
-/store/all.html     /
-/store/index.html     /
-/store/store-chrysalis.html     /books/chrysalis
-/store/store-disc.html     /videos/boy_or_girl
-/store/store-dregerhistory.html     /books/medicalinvention
-/store/store-mani.html     /yellowforhemaphrodites
-/store/store-preves.html     /intersexandidentity
-/store/store-tpc.html     /videos/total_patient_care
-/treatment.html     /node/143
-/tsresources.html     /node/186
-/vtlawkeynote.html     /node/40
-/whelanjan2002.html     /node/87
-/woodvcgstudios.html     /node/142
-/xxxy.html     /node/695
-/books/age_of_ethics/     /books/ageofethics/
-/node/726/     /faq/conditions/know/
-/lessonsfromtheintersexed/     /books/lessons/
-/user/11/     /
-/legal/colombia/     /
-/legal?from=10    /legal/
-/legal?from=0    /legal/
-/taxonomy/term/7?from=10    /taxonomy/term/7/
-/taxonomy/term/7?from=20    /taxonomy/term/7/
-/taxonomy/term/7?from=0    /taxonomy/term/7/
-/new/   /
-/new/*   /
-/node/feed   /
-/books?from=10   /books/
-/books?from=0   /books/
-/about/emeritus?from=0   /about/emeritus/
-/about/emeritus?from=10   /about/emeritus/
-/about/emeritus?from=20   /about/emeritus/
-/about/emeritus?from=30   /about/emeritus/
-/about/emeritus?from=40   /about/emeritus/
-/library/recentpublications?from=0   /library/recentpublications/
-/library/recentpublications?from=10   /library/recentpublications/
-/library/recentpublications?from=20   /library/recentpublications/
-/library/recentpublications?from=30   /library/recentpublications/
-/news?from=0   /news/
-/news?from=10   /news/
-/news?from=20   /news/
-/news?from=30   /news/
-/news?from=40   /news/
-/news?from=50   /news/
-/news?from=60   /news/
-/news?from=70   /news/
-/news?from=80   /news/
-/news?from=90   /news/
-/news?from=100   /news/
-/news?from=110   /news/
-/news?from=120   /news/
-/news?from=130   /news/
-/news?from=140   /news/
-/node/view/*   /node/:splat
-/blog   /blog/
-/blog?from=0   /blog/
-/blog?from=10   /blog/
-/blog?from=20   /blog/
-/blog?from=30   /blog/
-/blog?from=40   /blog/
-/blog?from=50   /blog/
-/blog?from=60   /blog/
-/blog?from=70   /blog/
-/blog/1?from=0   /blog/1/
-/blog/1?from=10   /blog/1/
-/search/node   /
-/blog/11?from=0   /blog/11/
-/blog/11?from=10   /blog/11/
-/blog/214?from=0   /blog/214/
-/blog/214?from=10   /blog/214/
-/about/staff/cheryl/*   /about/chase/:splat
-/ageofethics/   /books/ageofethics/
-/board/dreger/   /about/dreger/
-/chrysalis/  /books/chrysalis/
-/discoveryvideo/   /videos/boy_or_girl/
-/medicalboard/   /about/medicalboard/
-/medicalinvention/   /books/medicalinvention/
-/newsletter.html   /library/hwa/
-/newsletter.pdf   /library/hwa/
-/newsletter.gif   /library/hwa/
-/newsletter.jpg   /library/hwa/
-/totalpatientcare/ /videos/total_patient_care/
+# Redirects for Cloudflare Pages.
+# Static rules must come before any wildcard rule: Pages counts every rule after the
+# first wildcard as 'dynamic' and silently ignores everything past 100 of those.
+
+/donate     /     301
+/hermaphroditesspeak/     /videos/hermaphrodites_speak/     301
+/lessonsfromtheintersexed/     /books/lessons/     301
+/library/books/     /books/     301
+/videos/sf__hrc__hearing/     /videos/sf_hrc_hearing/     301
+/files/SFHRC__Intersex__Report.pdf     /files/SFHRC_Intersex_Report.pdf     301
+/articles/tips__for__parents/     /articles/tips_for_parents/     301
+/events/ducket2000/     /     301
+/search/     /     301
+/event/     /     301
+/contact/email/     /about/contact/     301
+/node/631/     /articles/tips_for_parents/     301
+/appeal/     /     301
+/advisoryboard.html     /about/medicalboard/     301
+/analog.html     /node/159/     301
+/anobib.html     /bibliographies/     301
+/articles/kaiserethicsrounds.pdf     /pdf/kaiserethicsrounds.pdf     301
+/barcellos-carta.html     /node/32/     301
+/bibliographies.htm     /bibliographies/     301
+/bigbib.html     /bibliographies/     301
+/bookshelf.html     /taxonomy/page/or/37/     301
+/burton2002.html     /node/196/     301
+/buy.html     /videos/     301
+/chrysalis.html     /books/chrysalis/     301
+/compare.html     /compare/     301
+/dreger-ambivalent.htm     /node/106/     301
+/dregerart.html     /node/106     301
+/duckett2000.html     /node/124     301
+/enfrent.html     /node/114     301
+/enslerboston.html     /node/693     301
+/espanol/comparacion.html     /node/158     301
+/espanol/nuevemitos.html     /node/7     301
+/espanol/que.html     /node/151     301
+/events/2001-11-creatingchange.html     /node/63     301
+/faq_contents.html     /faq/     301
+/faq-medical.html     /faq/     301
+/faq/faq-ais.html     /faq/conditions/     301
+/faq/faq-ally.html     /node/191     301
+/faq/faq-gender.html     /node/101     301
+/faq/faq-isna.html     /node/727     301
+/faq/faq-legal.html     /node/128     301
+/faq/language.html     /node/16     301
+/faq/progestin.html     /faq/conditions/progestin/     301
+/faq/writing-guidelines.html     /node/169     301
+/faq.html     /faq/     301
+/faq2.html     /faq/     301
+/foley-morley.html     /node/83     301
+/frequency.html     /faq/frequency/     301
+/hermspeak.html     /videos/hermaphrodites_speak     301
+/history.html     /library/history     301
+/HWA     /library/hwa     301
+/hypospadias-guide.html     /node/81     301
+/hypospadias.html     /node/81     301
+/index-sp     /espanol     301
+/isna-news.html     /     301
+/isnainnews.html     /     301
+/join.html     https://secure.groundspring.org/dn/index.php?aid=27776     301
+/legal.html     /legal     301
+/lessonsfromtheintersexed     /books/lessons     301
+/library/bibbyauthor.html     /node/184     301
+/library/bibbyyear.html     /node/118     301
+/library/bibliography.html     /bibliographies     301
+/library/bibonline.html     /node/22     301
+/links.html     /weblink/     301
+/membership.html     https://secure.groundspring.org/dn/index.php?aid=27776     301
+/missingvagina.html     /node/156     301
+/mwpes2000.html     /node/85     301
+/new.html     /new     301
+/newbib.html     /library/bibliography.html     301
+/news/archive/00000001.cgi     /node/57     301
+/news/archive/00000002.cgi     /node/56     301
+/news/archive/00000003.cgi     /node/8     301
+/news/archive/00000004.cgi     /node/104     301
+/news/archive/00000005.cgi     /node/28     301
+/news/archive/00000006.cgi     /node/177     301
+/news/archive/00000007.cgi     /node/111     301
+/news/archive/00000008.cgi     /node/90     301
+/news/archive/00000009.cgi     /node/95     301
+/news/archive/00000010.cgi     /node/67     301
+/news/archive/00000011.cgi     /node/115     301
+/news/archive/00000012.cgi     /node/15     301
+/news/archive/00000013.cgi     /node/98     301
+/news/archive/00000014.cgi     /node/175     301
+/news/archive/00000015.cgi     /node/24     301
+/news/archive/00000016.cgi     /node/100     301
+/news/archive/00000017.cgi     /node/174     301
+/news/archive/00000018.cgi     /node/50     301
+/news/archive/00000019.cgi     /node/65     301
+/news/archive/00000020.cgi     /node/46     301
+/news/archive/00000021.cgi     /node/108     301
+/news/archive/00000022.cgi     /node/123     301
+/news/archive/00000023.cgi     /node/96     301
+/news/archive/00000024.cgi     /node/176     301
+/news/archive/00000025.cgi     /node/72     301
+/news/archive/00000026.cgi     /node/52     301
+/news/archive/00000027.cgi     /node/9     301
+/news/archive/00000028.cgi     /node/109     301
+/news/archive/00000029.cgi     /node/146     301
+/news/archive/00000030.cgi     /node/4     301
+/news/archive/00000031.cgi     /node/190     301
+/news/archive/00000032.cgi     /node/173     301
+/news/archive/00000033.cgi     /node/131     301
+/news/archive/00000034.cgi     /node/136     301
+/news/archive/00000035.cgi     /node/178     301
+/news/archive/00000036.cgi     /node/99     301
+/news/archive/00000037.cgi     /node/161     301
+/news/archive/00000038.cgi     /node/49     301
+/news/archive/00000039.cgi     /node/129     301
+/news/archive/00000040.cgi     /node/141     301
+/news/archive/00000041.cgi     /node/103     301
+/news/archive/00000042.cgi     /node/30     301
+/news/archive/00000043.cgi     /node/19     301
+/news/archive/00000044.cgi     /node/154     301
+/pdf/dreger-compare.pdf     /pdf/compare.pdf     301
+/personas-is.html     /node/64     301
+/pr02-23-00.html     /node/153     301
+/pr06-25-00.html     /node/89     301
+/pr07-09-01.html     /node/170     301
+/pr1-13-98.html     /node/60     301
+/pr1-15-98.html     /node/140     301
+/pr1-98.html     /node/69     301
+/pr10-21-98.html     /node/31     301
+/pr10-25-99.html     /node/181     301
+/pr11-15-98.html     /node/76     301
+/pr11-18-97.html     /node/189     301
+/pr11-26-97.html     /node/165     301
+/pr11-27-98.html     /node/144     301
+/pr12-11-98.html     /node/36     301
+/pr12-15-97.html     /node/25     301
+/pr12-20-97.html     /node/134     301
+/pr12-4-97.html     /node/185     301
+/pr12-97.html     /node/2     301
+/pr2-11-98.html     /node/41     301
+/pr2-23-99.html     /node/82     301
+/pr2-5-98.html     /node/120     301
+/pr2-6-98.html     /node/157     301
+/pr20010725.html     /node/44     301
+/pr20010816.html     /node/33     301
+/pr20011005.html     /node/119     301
+/pr20011009.html     /node/179     301
+/pr20011201.html     /node/164     301
+/pr20011202.html     /node/133     301
+/pr20011228.html     /node/122     301
+/pr20020103.html     /node/102     301
+/pr20020107.html     /node/152     301
+/pr20020118.html     /node/37     301
+/pr20020120.html     /node/150     301
+/pr20020204.html     /node/53     301
+/pr20020212.html     /node/121     301
+/pr20020218.html     /node/135     301
+/pr20030205.html     /node/145     301
+/pr20030515.html     /node/93     301
+/pr20030528.html     /node/168     301
+/pr20030722.html     /node/116     301
+/pr20030729.html     /node/73     301
+/pr20030930.html     /node/29     301
+/pr20031022.html     /node/55     301
+/pr3-11-98.html     /node/188     301
+/pr3-15-98.html     /node/183     301
+/pr3-16-98.html     /node/79     301
+/pr3-5-98.html     /node/54     301
+/pr3-7-98.html     /node/18     301
+/pr4-29-99.html     /node/107     301
+/pr4-6-98.html     /node/77     301
+/pr5-1-98.html     /node/1     301
+/pr5-20-98.html     /node/160     301
+/pr5-22-98.html     /node/71     301
+/pr5-24-98.html     /node/45     301
+/pr5-29-98.html     /node/132     301
+/pr5-5-98.html     /node/92     301
+/pr6-4-98.html     /node/182     301
+/pr7-12-98.html     /node/80     301
+/pr7-13-98.html     /node/70     301
+/pr7-27-98.html     /node/17     301
+/pr7-28-98.html     /node/48     301
+/pr8-20-99.html     /node/167     301
+/pr8-26-99.html     /node/172     301
+/pr8-6-98.html     /node/180     301
+/pr8-7-98.html     /node/137     301
+/pr9-1-97.html     /node/127     301
+/pr9-1-98.html     /node/47     301
+/pr9-11-97.html     /node/14     301
+/pr9-2-98.html     /node/84     301
+/pr9-28-99.html     /node/59     301
+/pr9-9-99.html     /node/117     301
+/pressrelbib.html     /     301
+/readonline.html     /bibliographies     301
+/recentpubs.html     /library/recentpublications     301
+/recommendations.html     /node/138     301
+/reinerprecepts.html     /node/694     301
+/resolution.html     /node/78     301
+/staffboard.html     /taxonomy/page/or/3     301
+/store-dregerethics.html     /ageofethics     301
+/store-herm.html     /videos/hermaphrodites_speak     301
+/store-kesslerlessons.html     /books/lessons     301
+/store/all.html     /     301
+/store/index.html     /     301
+/store/store-chrysalis.html     /books/chrysalis     301
+/store/store-disc.html     /videos/boy_or_girl     301
+/store/store-dregerhistory.html     /books/medicalinvention     301
+/store/store-mani.html     /yellowforhemaphrodites     301
+/store/store-preves.html     /intersexandidentity     301
+/store/store-tpc.html     /videos/total_patient_care     301
+/treatment.html     /node/143     301
+/tsresources.html     /node/186     301
+/vtlawkeynote.html     /node/40     301
+/whelanjan2002.html     /node/87     301
+/woodvcgstudios.html     /node/142     301
+/xxxy.html     /node/695     301
+/books/age_of_ethics/     /books/ageofethics/     301
+/node/726/     /faq/conditions/know/     301
+/user/11/     /     301
+/legal/colombia/     /     301
+/new/     /     301
+/node/feed     /     301
+/search/node     /     301
+/ageofethics/     /books/ageofethics/     301
+/board/dreger/     /about/dreger/     301
+/chrysalis/     /books/chrysalis/     301
+/discoveryvideo/     /videos/boy_or_girl/     301
+/medicalinvention/     /books/medicalinvention/     301
+/newsletter.html     /library/hwa/     301
+/newsletter.pdf     /library/hwa/     301
+/newsletter.gif     /library/hwa/     301
+/newsletter.jpg     /library/hwa/     301
+
+# Pages applies redirects even when a real page exists (Netlify did not), so real pages
+# that sit under a wildcard below are exempted here with a 200 pass-through.
+
+/event/both_los_angeles/     /event/both_los_angeles/     200
+/bibliographies/     /bibliographies/     200
+/bibliographies/year/     /bibliographies/year/     200
+/bibliographies/with_urls/     /bibliographies/with_urls/     200
+/bibliographies/author/     /bibliographies/author/     200
+/about/staff/cheryl/     /about/staff/cheryl/     200
+
+# Wildcard rules (keep these last).
+
+/event/*     /     301
+/bibliographies/*     /bibliographies/     301
+/colombia.*.html     /colombia/     301
+/hwa.*.html     /library/hwa     301
+/new/*     /     301
+/node/view/*     /node/:splat     301
+/about/staff/cheryl/*     /about/chase/:splat     301

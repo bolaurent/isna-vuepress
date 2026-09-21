@@ -25,7 +25,7 @@
   },
   "scripts": {
     "dev": "vuepress dev src",
-    "build": "vuepress build src -d _book",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider vuepress build src -d _book",
     "lint": "eslint  --quiet --ext .js,.vue --no-ignore --config .eslintrc.json src/.vuepress/**/*.js",
     "test": "markdownlint README.md src/**/*.md src/*.md"
   }
