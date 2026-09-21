@@ -8,9 +8,6 @@ module.exports = {
     ['link', {rel: 'icon', href: '/favicon.ico'}],
   ],
   plugins: {
-    '@vuepress/google-analytics': {
-      ga: 'UA-105500-1',
-    },
     'autometa': {
       site: {
         name: 'ISNA',
