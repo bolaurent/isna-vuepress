@@ -16,6 +16,7 @@
     "eslint-config-google": "^0.9.1",
     "eslint-plugin-vue": "^5.2.3",
     "markdownlint-cli": "^0.3.1",
+    "pagefind": "1.6.0",
     "vuepress": "^1.0.4",
     "vuepress-plugin-autometa": "^0.1.12",
     "vuepress-plugin-canonical": "^1.0.0",
@@ -24,7 +25,7 @@
   },
   "scripts": {
     "dev": "vuepress dev src",
-    "build": "NODE_OPTIONS=--openssl-legacy-provider vuepress build src -d _book",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider vuepress build src -d _book && node search/build-index.js",
     "lint": "eslint  --quiet --ext .js,.vue --no-ignore --config .eslintrc.json src/.vuepress/**/*.js",
     "test": "markdownlint README.md src/**/*.md src/*.md"
   }

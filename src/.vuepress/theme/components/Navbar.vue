@@ -28,7 +28,7 @@
           v-if="isAlgoliaSearch"
           :options="algolia"
       />
-      <SearchBox v-else-if="$site.themeConfig.search !== false && $page.frontmatter.search !== false"/>
+      <SiteSearch v-else-if="$site.themeConfig.search !== false && $page.frontmatter.search !== false"/>
       <NavLinks class="can-hide"/>
     </div>
   </header>
@@ -36,12 +36,12 @@
 
 <script>
   import AlgoliaSearchBox from '@AlgoliaSearchBox'
-  import SearchBox from '@SearchBox'
+  import SiteSearch from '@theme/components/SiteSearch.vue'
   import SidebarButton from '@parent-theme/components/SidebarButton.vue'
   import NavLinks from '@parent-theme/components/NavLinks.vue'
 
   export default {
-    components: { SidebarButton, NavLinks, SearchBox, AlgoliaSearchBox },
+    components: { SidebarButton, NavLinks, SiteSearch, AlgoliaSearchBox },
 
     data () {
       return {

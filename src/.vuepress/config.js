@@ -25,7 +25,7 @@ module.exports = {
     // (vuepress-plugin-robots mangled the sitemap URL to "https:/isna.org/...")
     'sitemap': {
       hostname: 'https://isna.org',
-      exclude: ['/404.html'],
+      exclude: ['/404.html', '/search/'],
     },
   },
   themeConfig: {
