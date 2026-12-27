@@ -25,6 +25,14 @@ While ISNA was in operation, it distributed these videos.
 *   [Is It a Boy or a Girl?][6]
 *   [Mani’s Story][7]
 
+Documents
+---------
+
+*   [Handbook for Parents](/files/digital_copy/parents.pdf) (PDF, 142 pages), Consortium on the Management of Disorders of Sex Development, 2006
+*   [Clinical Guidelines for the Management of Disorders of Sex Development in Childhood](/files/digital_copy/clinical.pdf) (PDF, 70 pages), Consortium on the Management of Disorders of Sex Development, 2006
+*   [Paradigm Shift in Intersex: Psychiatry’s Role](/pdf/gap2001.pdf) (PDF, 24 slides), Cheryl Chase, talk to the Group for Advancement of Psychiatry, April 20, 2001
+*   [ISNA Weekend Retreat, 1996](/pdf/Retreat1996.pdf) (PDF, 2 pages), pamphlet for the first ISNA retreat
+
 
 [What We're Reading][10]
 ------------------------
